@@ -2,6 +2,10 @@
 End-to-end Bank Customer Churn EDA using Python, Pandas, NumPy, Matplotlib and Seaborn. Includes data cleaning, business analysis, customer segmentation and visualizations.
 ## Project Overview
 This project focuses on analysing bank customer churn to understand customer behaviour and identify patterns associated with customer loss.
+#
+<a href="https://github.com/employehrdey-creator/Bank-Customer-Churn-EDA/blob/main/Bank%20customer%20churn.ipynb">
+    View My GitHub Project
+</a>
 
 ## Objectives
 - Understand customer churn patterns.
